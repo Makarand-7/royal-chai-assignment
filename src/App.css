@@ -1,38 +1,165 @@
-.App {
-  text-align: center;
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+body {
+  font-family: "Poppins", sans-serif;
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
 
-.App-header {
-  background-color: #282c34;
+  background-image: url('https://c.ndtvimg.com/2024-01/4abmtu2g_chai_625x300_02_January_24.jpg?im=FeatureCrop,algorithm=dnn,width=545,height=307');
+  background-size: cover;
+  color: #f5efe6;
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
-  align-items: center;
+  justify-content:flex-start;
+  align-items:center;
+}
+
+
+
+
+.container {
+  max-width: 600px;
+  text-align: center;
+  padding: 40px 30px;
+
+  /* Highlight Box */
+  background: rgba(20, 12, 8, 0.75);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 18px;
+
+  box-shadow: 
+    0 0 15px rgba(0, 0, 0, 0.6),
+    0 0 5px rgba(230, 190, 60, 0.15);
+
+  backdrop-filter: blur(6px);
+}
+
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  color: #d4af37;
+}
+
+.tagline {
+  font-style: italic;
+  margin: 10px 0 20px;
+}
+
+.description {
+  font-size: 0.95rem;
+  margin-bottom: 30px;
+  color: #e6dccf;
+}
+
+.launching {
+  font-family: "Playfair Display", serif;
+  color: #d4af37;
+  margin-bottom: 15px;
+}
+
+.countdown {
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
 }
 
-.App-link {
-  color: #61dafb;
+.time-box {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 12px 16px;
+  border-radius: 8px;
+  min-width: 75px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.time-box span {
+  font-size: 1.5rem;
+  font-weight: 600;
+  display: block;
+}
+
+.time-box small {
+  font-size: 0.75rem;
+}
+
+.signup {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.signup input {
+  padding: 12px;
+  width: 240px;
+  border-radius: 5px;
+  border: none;
+}
+
+.signup button {
+  padding: 12px 20px;
+  border-radius: 5px;
+  border: none;
+  background: #d4af37;
+  color: #2b1b12;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.signup button:hover {
+  background: #c09c30;
+}
+
+.socials i {
+  font-size: 1.3rem;
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+.socials i:hover {
+  color: #d4af37;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  body {
+    justify-content: center;
+    padding-left: 0;
+    padding-top: 0;
+
+    background-position: top center;
   }
-  to {
-    transform: rotate(360deg);
+
+  .container {
+    max-width: 92%;
+    padding: 26px 20px;
+
+ 
+    min-height: 55vh;          
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  
+    text-align: center;
+  }
+
+  .countdown {
+    gap: 10px;
+  }
+
+  .signup {
+    width: 100%;
+  }
+
+  .signup input,
+  .signup button {
+    width: 100%;
   }
 }
